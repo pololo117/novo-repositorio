@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+         var separdor = ', ';
+         var x = '';
+
+         do{
+         limite = prompt("digite o limite");
+
+         for (let i = 1; i <= limite; i++) {
+            if (i == limite) {
+                separador = '';
+            }
+            
+            x = x + i + separador;
+         }
+
+         alert(x);
+
+        }while(confirm("deseja executar novamente?"))
+    </script>
+</body>
+</html>

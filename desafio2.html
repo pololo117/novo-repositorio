@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+        do {
+            let time1, time2, golTime1, golTime2; // pega os nomes do time e o numero de gols de cada
+            time1 = prompt("digite o nome do time 1")
+            time2 = prompt("digite o nome do time 2")
+            golTime1 = parseInt(prompt("digite o numero de gols marcado pelo " + time1))
+            golTime2 = parseInt(prompt("digite o numero de gols marcado pelo " + time2))
+            
+            if (golTime1 > golTime2) { // verifica de o time 1 fez maisis gols que o time 2
+                document.write(time1 + " " + "(" + golTime1 + ")" + " | x | " + "(" + golTime2 + ")" + " " + time2 + "<br/>" + " Vitoria do " + time1)
+            } else if (golTime2 > golTime1) {
+                document.write(time1 + " " + "(" + golTime1 + ")" + "| x |" + "(" + golTime2 + ")" + " " + time2 + "<br/>" + " Vitoria do " + time2)
+            } else {
+                document.write(time1 + " " + "(" + golTime1 + ")" + "| x |" + "(" + golTime2 + ")" + " " + time2 + "<br/>" + " Empate ")
+            }
+
+        }
+        while (confirmacao = confirm("aperte ok para rodar de novo e cancelar para exibir"));
+        if (confirmacao = false) {
+            alert("programa encerrado")
+        }
+        
+    </script>
+</body>
+
+</html>
